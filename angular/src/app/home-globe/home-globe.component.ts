@@ -114,9 +114,10 @@ export class HomeGlobeComponent {
 	(e.features[0].geometry as Obj)['coordinates'].slice())
       this.popup.setHTML(e.features.map(f => {
 	var p = f.properties, l = p['logo'], n = p['networks'],
-	    w = l.includes('deims') ? 90 : l.includes('interact') ? 60 :
-		l.includes('sios') ? 40 : l.includes('AOV') ? 170 : 100,
-	    r = `
+	    w = l.includes('deims') ? 60 : l.includes('interact') ? 70 :
+		l.includes('sios') ? 50 : l.includes('AOV') ? 170 : 100
+	l = l.slice(l.lastIndexOf('/'))
+	var r = `
 	<div>
 	  <a href="/sites/${p['id']}"
 	     target="_blank"><strong>${p['name']}</strong></a>

@@ -22,15 +22,15 @@ body
 { width: 0; min-width: 0; height: auto; flex-basis: 0 }
 
 .popover #aov
-{ flex-grow: calc(32/7); aspect-ratio: 32/7 }
+{ flex-grow: calc(981/215); aspect-ratio: 981/215 }
 
 .popover #deims
-{ flex-grow: calc(56/13); aspect-ratio: 56/13 }
+{ flex-grow: calc(107/25); aspect-ratio: 107/25 }
 
 .popover #interact
-{ flex-grow: calc(40/17); aspect-ratio: 40/17 }
+{ flex-grow: calc(324/155); aspect-ratio: 324/155 }
 
 .popover #sios
-{ flex-grow: calc(32/15); aspect-ratio: 32/15 }
+{ flex-grow: calc(100/47); aspect-ratio: 100/47 }
 
 vite-error-overlay { display: none }
